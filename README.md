@@ -30,3 +30,15 @@
 
 **Day 1 - Requirement Analysis completed.**
 
+**## Upcoming Development**
+
+
+
+**- Database Design**
+
+**- MySQL Database Creation**
+
+**- Java Application Development**
+
+**- JDBC Connectivity**
+
